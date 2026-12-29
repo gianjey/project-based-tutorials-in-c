@@ -1,5 +1,29 @@
 # Project Based Tutorials in C
 
+**English** | [Italiano](README.it.md)
+
+## About this repository
+
+This is a fork of the repository that GitHub now lists as [SWPFlow/C-Project-Based-Tutorials](https://github.com/SWPFlow/C-Project-Based-Tutorials), a list of tutorials that lead to building small and large projects in C. Almost all the commits (99 of 110) are signed Robby, Robby Faller or rby90; the fork stops at the upstream commit of 2020-09-12 and adds nothing of its own apart from this section. There is no license file.
+
+The list has about 140 links (a series in several parts has one link per part) in seven categories:
+
+| Category | Links | Examples of what is built |
+| --- | --- | --- |
+| Computer Architecture | 10 | Emulators, virtual machines |
+| Computer Networking | 15 | Network programming, servers |
+| Databases | 1 | A database |
+| Game Development | 33 | Clones of classic games, a chess engine, a roguelike |
+| Operating Systems | 29 | Kernels, shells, small operating systems |
+| Programming Languages | 42 | Compilers, interpreters, regular expression matchers, garbage collectors |
+| Uncategorized | 9 | A text editor, a video player, a hash table, a zip tool |
+
+Some entries carry a tag that says what kind of material it is or what state it is in: `book`, `course`, `video`, `in-progress`, `abandoned`.
+
+The other files are `resources.md`, 16 further links (reference material on C, practice projects and a similar list), and `CONTRIBUTING.md`, which explains the format of the entries and the tags.
+
+---
+
 A list of tutorials that work towards the making of small to large projects in C.
 
 ## Table of Contents
