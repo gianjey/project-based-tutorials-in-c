@@ -22,6 +22,10 @@ Some entries carry a tag that says what kind of material it is or what state it 
 
 The other files are `resources.md`, 16 further links (reference material on C, practice projects and a similar list), and `CONTRIBUTING.md`, which explains the format of the entries and the tags.
 
+### Link check
+
+All the links in the Markdown files of this repository were tested automatically on 30 December 2026: 156 distinct addresses, of which 139 answered correctly, 13 no longer answered (page not found or domain that no longer exists, tested twice) and 4 could not be verified automatically (the site refuses automated requests, asks for a login or did not answer). For 2 of the links that no longer answered the new address of the same resource was found, checked and put in place of the old one, with the note "link updated on 30 December 2026". The other 11 are marked in the text, right after the link, as no longer valid, with the date and, where one exists, a link to the copy kept by the Internet Archive (11 of 11). Nothing was removed and the other links were left as they are.
+
 ---
 
 A list of tutorials that work towards the making of small to large projects in C.
@@ -40,13 +44,13 @@ A list of tutorials that work towards the making of small to large projects in C
 
 * [Bitwise](https://github.com/pervognsen/bitwise) `video` `abandoned`
 * [Emulator 101](http://emulator101.com/)
-* [Implementing a Virtual Machine in C](https://felixangell.com/blogs/virtual-machine-in-c)
+* [Implementing a Virtual Machine in C](https://felixangell.com/blogs/virtual-machine-in-c) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20210131224445/https://felixangell.com/blogs/virtual-machine-in-c))_
 * Writing a Chip 8 Emulator `in-progress`
-   * [Part 1](http://craigthomas.ca/blog/2014/06/21/writing-a-chip-8-emulator-part-1/)
-   * [Part 2](http://craigthomas.ca/blog/2014/07/17/writing-a-chip-8-emulator-part-2/)
-   * [Part 3](http://craigthomas.ca/blog/2015/02/19/writing-a-chip-8-emulator-draw-command-part-3/)
-   * [Part 4](http://craigthomas.ca/blog/2017/10/15/writing-a-chip-8-emulator-built-in-font-set-part-4/)
-   * [Part 5](http://craigthomas.ca/blog/2018/09/07/writing-a-chip-8-emulator-instruction-set-part-5/)
+   * [Part 1](http://craigthomas.ca/blog/2014/06/21/writing-a-chip-8-emulator-part-1/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250427051212/http://craigthomas.ca/blog/2014/06/21/writing-a-chip-8-emulator-part-1/))_
+   * [Part 2](http://craigthomas.ca/blog/2014/07/17/writing-a-chip-8-emulator-part-2/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260111044638/http://craigthomas.ca/blog/2014/07/17/writing-a-chip-8-emulator-part-2/))_
+   * [Part 3](http://craigthomas.ca/blog/2015/02/19/writing-a-chip-8-emulator-draw-command-part-3/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260530005204/https://craigthomas.ca/blog/2015/02/19/writing-a-chip-8-emulator-draw-command-part-3/))_
+   * [Part 4](http://craigthomas.ca/blog/2017/10/15/writing-a-chip-8-emulator-built-in-font-set-part-4/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260530005151/https://craigthomas.ca/blog/2017/10/15/writing-a-chip-8-emulator-built-in-font-set-part-4/))_
+   * [Part 5](http://craigthomas.ca/blog/2018/09/07/writing-a-chip-8-emulator-instruction-set-part-5/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260101061125/https://craigthomas.ca/blog/2018/09/07/writing-a-chip-8-emulator-instruction-set-part-5/))_
 * [Writing a Game Boy emulator](https://cturt.github.io/cinoop.html)
 * [Write your Own Virtual Machine](https://justinmeiners.github.io/lc3-vm/)
 
@@ -56,11 +60,11 @@ A list of tutorials that work towards the making of small to large projects in C
 * [Concurrent Servers](https://eli.thegreenplace.net/2017/concurrent-servers-part-1-introduction/)
 * [HTTP Server: Everything you need to know to Build a simple HTTP server from scratch](https://medium.com/from-the-scratch/http-server-what-do-you-need-to-know-to-build-a-simple-http-server-from-scratch-d1ef8945e4fa)
 * Let's code a TCP/IP stack
-    * [Part 1: Ethernet & ARP](http://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/)
-    * [Part 2: IPv4 & ICMPv4](http://www.saminiir.com/lets-code-tcp-ip-stack-2-ipv4-icmpv4/)
-    * [Part 3: TCP Basics & Handshake](http://www.saminiir.com/lets-code-tcp-ip-stack-3-tcp-handshake/)
-    * [Part 4: TCP Data Flow & Socket API](http://www.saminiir.com/lets-code-tcp-ip-stack-4-tcp-data-flow-socket-api/)
-    * [Part 5: TCP Retransmission](http://www.saminiir.com/lets-code-tcp-ip-stack-5-tcp-retransmission/)
+    * [Part 1: Ethernet & ARP](http://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20261109214035/https://www.saminiir.com/lets-code-tcp-ip-stack-1-ethernet-arp/))_
+    * [Part 2: IPv4 & ICMPv4](http://www.saminiir.com/lets-code-tcp-ip-stack-2-ipv4-icmpv4/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20261016082318/https://www.saminiir.com/lets-code-tcp-ip-stack-2-ipv4-icmpv4/))_
+    * [Part 3: TCP Basics & Handshake](http://www.saminiir.com/lets-code-tcp-ip-stack-3-tcp-handshake/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20250825221307/http://www.saminiir.com/lets-code-tcp-ip-stack-3-tcp-handshake/))_
+    * [Part 4: TCP Data Flow & Socket API](http://www.saminiir.com/lets-code-tcp-ip-stack-4-tcp-data-flow-socket-api/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20251125100932/http://www.saminiir.com/lets-code-tcp-ip-stack-4-tcp-data-flow-socket-api/))_
+    * [Part 5: TCP Retransmission](http://www.saminiir.com/lets-code-tcp-ip-stack-5-tcp-retransmission/) _(link no longer valid as of 30 December 2026; [archived copy](https://web.archive.org/web/20260215124952/https://www.saminiir.com/lets-code-tcp-ip-stack-5-tcp-retransmission/))_
 * [Let's make a NTP Client in C](https://lettier.github.io/posts/2016-04-26-lets-make-a-ntp-client-in-c.html)
 * Write an MQTT broker from scratch
     * [Part 1 - The protocol](https://codepr.github.io/posts/sol-mqtt-broker)
@@ -89,7 +93,7 @@ A list of tutorials that work towards the making of small to large projects in C
 * [Hangman](https://www.youtube.com/playlist?list=PLZ1QII7yudbd2ZHYSEWrSddsvD5PW_r5O) `video`
 * [How to Program an NES game in C](https://nesdoug.com/)
 * [How to Program a Text Adventure in C](https://helderman.github.io/htpataic/htpataic01.html) `in-progress`
-* [Implementing Solitaire in C](https://jborza.github.io/games/2020/07/12/solitaire-cli.html)
+* [Implementing Solitaire in C](https://jborza.com/post/2020-07-12-solitaire-cli/) _(link updated on 30 December 2026)_
 * [Invaders Clone](https://gtk.dashgl.com/?folder=Invaders)
 * [Learn How To Develop Your Own GameBoy Games](https://www.youtube.com/playlist?list=PLeEj4c2zF7PaFv5MPYhNAkBGrkx4iPGJo) `video` `in-progress`
 * [Learn Video Game Programming in C](https://www.youtube.com/playlist?list=PLT6WFYYZE6uLMcPGS3qfpYm7T_gViYMMt) `video`
@@ -141,7 +145,7 @@ A list of tutorials that work towards the making of small to large projects in C
 * [Write a Simple Memory Allocator](https://arjunsreedharan.org/post/148675821737/write-a-simple-memory-allocator)
 * [Write a System Call](https://brennan.io/2016/11/14/kernel-dev-ep3/)
 * [Writing a FUSE Filesystem](https://www.cs.nmsu.edu/~pfeiffer/fuse-tutorial/)
-* [Writing a shell in C](https://danishprakash.github.io/2018/01/15/write-a-shell.html)
+* [Writing a shell in C](https://danishpraka.sh/posts/write-a-shell/) _(link updated on 30 December 2026)_
 * Writing a Unix Shell
    * [Part 1](https://indradhanush.github.io/blog/writing-a-unix-shell-part-1)
    * [Part 2](https://indradhanush.github.io/blog/writing-a-unix-shell-part-2)

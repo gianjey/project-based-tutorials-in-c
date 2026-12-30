@@ -1,5 +1,7 @@
 # Resources
 
+> **Link check, 30 December 2026:** 16 links tested in this file: 15 valid, 0 moved and replaced with the new address, 0 no longer valid (both kinds are marked in the text; the dead ones with an archived copy where one exists), 1 not verifiable automatically.
+
 * C
     * [awesome-c](https://github.com/kozross/awesome-c)
     * [Modern C](https://gforge.inria.fr/frs/download.php/latestfile/5298/ModernC.pdf)
